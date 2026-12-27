@@ -1,4 +1,4 @@
-### microbump
+<img src="./banner.svg" width="100%" alt="microbump: a scan finds one bad dot. Root cause: human prompt.">
 
 I analyze failures for a living. Now I let AI create new ones.
 
